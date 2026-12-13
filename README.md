@@ -1,22 +1,52 @@
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" alt="Hello"/>
-</p>
+<div align="center">
+
+### 👋 Hi, I'm Divyansh Gupta
+
+**Java Backend Engineer** · Spring Boot · GenAI · DSA
+CS @ IIIT Nagpur (2029) · Nagpur, India
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1A936F?style=for-the-badge&logo=vercel&logoColor=white)](https://divyansh-exe.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/divyansh-gupta-269334373)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/jarvis1411)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyansh3578@gmail.com)
+
+</div>
+
+---
+
+## ⚡ Right now
+
+- 🔧 **Building:** production-grade REST services with Spring Boot, JPA and JWT auth
+- 🤖 **Exploring:** LLM-powered APIs, classification pipelines and semantic search
+- 🧠 **Thinking about:** "How do I make backend systems smarter without making them fragile?"
 
 ## 🚀 About Me
-**Hi, I'm Divyansh Gupta 👋**
 
-Java Backend Engineer based in Nagpur, studying Computer Science at IIIT Nagpur (CGPA 8.7, graduating 2029). I build production-style backend services with Spring Boot, REST APIs and JWT-secured authentication, and I'm adding AI features like LLM-powered APIs, classification pipelines and semantic search to backend systems.
+I'm a Java Backend Engineer with a strong DSA foundation and hands-on experience building full-stack projects. I focus on secure, scalable, production-style services: REST APIs, databases, and AI features. I like owning a problem end to end, from the API and data model to the frontend.
 
-I have a strong DSA foundation and enjoy building full-stack projects end to end: API design, data models, and frontend.
-
-## 💻 What I'm Building
+## 💻 Featured projects
 
 ### 🤖 AI
 
 | **Project** | **What it does** | **Stack** | **Links** |
 | --- | --- | --- | --- |
-| **PramaanAI** | AI-powered bid compliance and verification platform. Automates tender compliance checks with AI, OCR and rule-based validation, adds risk detection, and uses blockchain-based auditing for tamper-evident records. The final decision stays with the authorized officer. | AI · OCR · Blockchain · Vercel | [Repo](https://github.com/divyansh-exe/YOUR-REPO) · [Live](https://YOUR-LIVE-URL) |
-| **CivicSeva** | AI-powered urban complaint management. Automatically classifies, prioritizes and routes citizen-reported issues to the right authorities, with real-time complaint tracking for transparency. | Spring Boot · React · ML Services | [Repo](https://github.com/divyansh-exe/YOUR-REPO) |
+| **PramaanAI** | AI-powered bid compliance and verification platform. Automates tender checks with AI, OCR and rule-based validation, adds risk detection, and uses blockchain auditing for tamper-evident records. The final decision stays with the authorized officer. | AI · OCR · Blockchain · Vercel | [Repo](https://github.com/divyansh-exe/YOUR-REPO) · [Live](https://YOUR-LIVE-URL) |
+| **CivicSeva** | AI-powered urban complaint management. Classifies, prioritizes and routes citizen-reported issues to the right authorities, with real-time complaint tracking. | Spring Boot · React · ML Services | [Repo](https://github.com/divyansh-exe/YOUR-REPO) |
+
+**How PramaanAI works:**
+
+```text
+Tender document ──▶ OCR extraction
+                       ├──▶ Rule-based validation
+                       ├──▶ AI risk detection
+                       └──▶ Government data verification
+                                    │
+                                    ▼
+                    Authorized officer decision
+                                    │
+                                    ▼
+                    Blockchain audit record (tamper-evident)
+```
 
 ---
 
@@ -24,30 +54,16 @@ I have a strong DSA foundation and enjoy building full-stack projects end to end
 
 | **Project** | **What it does** | **Stack** | **Links** |
 | --- | --- | --- | --- |
-| **CryptoScope** | Cryptocurrency analytics platform for tracking real-time market data, managing a personal portfolio, and learning about blockchain. Integrates live market data APIs into a responsive interface. | Web · Live Market Data APIs | [Repo](https://github.com/divyansh-exe/YOUR-REPO) |
+| **CryptoScope** | Crypto analytics platform for tracking real-time market data and managing a personal portfolio. Integrates live market APIs into a responsive interface. | Web · Live Market Data APIs | [Repo](https://github.com/divyansh-exe/YOUR-REPO) |
 
-<br/>
-
-## 🔗 Connect
+## 🛠️ Tech stack
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1A936F?style=for-the-badge&logo=vercel&logoColor=white)](https://divyansh-exe.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/divyansh-gupta-269334373)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/jarvis1411)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyansh3578@gmail.com)
-
-</div>
-
-<br/>
-
-## 🛠️ Tech Stack
-
-<div align="center">
 
 **Languages**
 <br/>
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Backend**
 <br/>
@@ -71,22 +87,23 @@ I have a strong DSA foundation and enjoy building full-stack projects end to end
 
 </div>
 
-<br/>
+## 📊 GitHub stats
 
-## 🌱 Currently
-- Building production-grade REST services with Spring Boot, JPA and JWT authentication
-- Adding AI features to backend systems: LLM-powered APIs, classification pipelines and semantic search
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=divyansh3578-code&theme=transparent&hide_border=true&include_all_commits=true&show=prs_merged,prs_merged_percentage" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=divyansh3578-code&theme=merko&hide_border=false" />
+</p>
 
-<br/>
+## 🤝 Let's build
 
-## 📊 GitHub Stats
+- 🔍 **Looking for:** backend internships, AI-integration projects, and collaborators on production-style systems
+- 📬 **Reach me:** divyansh3578@gmail.com
+- 🧩 **Always up for:** DSA practice, hackathons and talking about system design
+
+---
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=divyansh3578-code&theme=merko&hide_border=false" width="70%"/>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:114b5f,100:1a936f&height=100&section=footer" width="100%"/>
+*Write it clean, write it tested, then make it smart.*
 
 </div>
