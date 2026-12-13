@@ -83,7 +83,7 @@ I have a strong DSA foundation and enjoy building full-stack projects end to end
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=divyansh-exe&theme=merko&hide_border=false" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=divyansh3578-code&theme=merko&hide_border=false" width="70%"/>
 
 <br/><br/>
 
