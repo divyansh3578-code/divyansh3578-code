@@ -97,7 +97,7 @@ Tender document ──▶ OCR extraction
 
 <br/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=divyansh3578-code&show_icons=true&hide_border=false&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=1A936F&border_color=1A936F&ring_color=1A936F&show=prs_merged,prs_merged_percentage&include_all_commits=true&v=2" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=divyansh3578-code&show_icons=true&hide_border=false&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=1A936F&border_color=1A936F&ring_color=1A936F&show=prs_merged,prs_merged_percentage&v=3" />
 <img height="170" src="https://streak-stats.demolab.com/?user=divyansh3578-code&background=0D1117&border=1A936F&stroke=1A936F&ring=1A936F&fire=1A936F&currStreakLabel=58A6FF&sideLabels=C9D1D9&sideNums=1A936F&dates=8B949E&currStreakNum=FFFFFF&border_radius=12&v=2" />
 
 </div>
