@@ -89,7 +89,7 @@ Tender document ──▶ OCR extraction
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
-<h2 align="center">📊 GitHub Stats</h2>
+
 
 <div align="center">
 
@@ -101,7 +101,7 @@ Tender document ──▶ OCR extraction
 <img height="170" src="https://streak-stats.demolab.com/?user=divyansh3578-code&background=0D1117&border=1A936F&stroke=1A936F&ring=1A936F&fire=1A936F&currStreakLabel=58A6FF&sideLabels=C9D1D9&sideNums=1A936F&dates=8B949E&currStreakNum=FFFFFF&border_radius=12" />
 
 </div>
-## 🤝 Let's build
+<h2 align="center">🤝 Let's build</h2>
 
 - 🔍 **Looking for:** backend internships, AI-integration projects, and collaborators on production-style systems
 - 📬 **Reach me:** divyansh3578@gmail.com
