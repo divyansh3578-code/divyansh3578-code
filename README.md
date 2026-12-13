@@ -89,7 +89,7 @@ Tender document ──▶ OCR extraction
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
-## 📊 GitHub stats
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
 
@@ -98,10 +98,9 @@ Tender document ──▶ OCR extraction
 <br/>
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=divyansh3578-code&show_icons=true&hide_border=false&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=1A936F&border_color=1A936F&ring_color=1A936F&show=prs_merged,prs_merged_percentage&include_all_commits=true" />
-<img height="170" src="https://streak-stats.demolab.com/?user=divyansh3578-code&background=0D1117&border=1A936F&stroke=1A936F&ring=1A936F&fire=1A936F&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&border_radius=12" />
+<img height="170" src="https://streak-stats.demolab.com/?user=divyansh3578-code&background=0D1117&border=1A936F&stroke=1A936F&ring=1A936F&fire=1A936F&currStreakLabel=58A6FF&sideLabels=C9D1D9&sideNums=1A936F&dates=8B949E&currStreakNum=FFFFFF&border_radius=12" />
 
 </div>
-
 ## 🤝 Let's build
 
 - 🔍 **Looking for:** backend internships, AI-integration projects, and collaborators on production-style systems
