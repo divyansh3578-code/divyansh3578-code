@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" alt="Hello"/>
+</p>
+
 <div align="center">
 
 ### 👋 Hi, I'm Divyansh Gupta
@@ -30,8 +34,8 @@ I'm a Java Backend Engineer with a strong DSA foundation and hands-on experience
 
 | **Project** | **What it does** | **Stack** | **Links** |
 | --- | --- | --- | --- |
-| **PramaanAI** | AI-powered bid compliance and verification platform. Automates tender checks with AI, OCR and rule-based validation, adds risk detection, and uses blockchain auditing for tamper-evident records. The final decision stays with the authorized officer. | AI · OCR · Blockchain · Vercel | [Repo](https://github.com/divyansh-exe/YOUR-REPO) · [Live](https://YOUR-LIVE-URL) |
-| **CivicSeva** | AI-powered urban complaint management. Classifies, prioritizes and routes citizen-reported issues to the right authorities, with real-time complaint tracking. | Spring Boot · React · ML Services | [Repo](https://github.com/divyansh-exe/YOUR-REPO) |
+| **PramaanAI** | AI-powered bid compliance and verification platform. Automates tender checks with AI, OCR and rule-based validation, adds risk detection, and uses blockchain auditing for tamper-evident records. The final decision stays with the authorized officer. | AI · OCR · Blockchain · Vercel | [Repo](https://github.com/divyansh3578-code/YOUR-REPO) · [Live](https://YOUR-LIVE-URL) |
+| **CivicSeva** | AI-powered urban complaint management. Classifies, prioritizes and routes citizen-reported issues to the right authorities, with real-time complaint tracking. | Spring Boot · React · ML Services | [Repo](https://github.com/divyansh3578-code/YOUR-REPO) |
 
 **How PramaanAI works:**
 
@@ -54,12 +58,11 @@ Tender document ──▶ OCR extraction
 
 | **Project** | **What it does** | **Stack** | **Links** |
 | --- | --- | --- | --- |
-| **CryptoScope** | Crypto analytics platform for tracking real-time market data and managing a personal portfolio. Integrates live market APIs into a responsive interface. | Web · Live Market Data APIs | [Repo](https://github.com/divyansh-exe/YOUR-REPO) |
+| **CryptoScope** | Crypto analytics platform for tracking real-time market data and managing a personal portfolio. Integrates live market APIs into a responsive interface. | Web · Live Market Data APIs | [Repo](https://github.com/divyansh3578-code/YOUR-REPO) |
 
 ## 🛠️ Tech stack
 
 <div align="center">
-
 
 **Languages**
 <br/>
@@ -105,5 +108,7 @@ Tender document ──▶ OCR extraction
 <div align="center">
 
 *Write it clean, write it tested, then make it smart.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:114b5f,100:1a936f&height=100&section=footer" width="100%"/>
 
 </div>
