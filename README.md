@@ -8,10 +8,9 @@
 
 **Java Backend Engineer** · Spring Boot · GenAI · DSA
 CS @ IIIT Nagpur (2029) · Nagpur, India
-
 [![Portfolio](https://img.shields.io/badge/Portfolio-1A936F?style=for-the-badge&logo=vercel&logoColor=white)](https://divyansh-exe.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/divyansh-gupta-269334373)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://www.leetcode.com/jarvis1411)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Divyansh1411_)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyansh3578@gmail.com)
 
 </div>
@@ -89,13 +88,18 @@ Tender document ──▶ OCR extraction
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 </div>
-
 ## 📊 GitHub stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=divyansh3578-code&theme=transparent&hide_border=true&include_all_commits=true&show=prs_merged,prs_merged_percentage" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=divyansh3578-code&theme=merko&hide_border=false" />
-</p>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=1A936F&center=true&vCenter=true&width=500&lines=GitHub+Stats+%F0%9F%93%8A" alt="GitHub Stats" />
+
+<br/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=divyansh3578-code&show_icons=true&hide_border=false&border_radius=12&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=1A936F&border_color=1A936F&ring_color=1A936F&show=prs_merged,prs_merged_percentage&include_all_commits=true" />
+<img height="170" src="https://streak-stats.demolab.com/?user=divyansh3578-code&background=0D1117&border=1A936F&stroke=1A936F&ring=1A936F&fire=1A936F&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&border_radius=12" />
+
+</div>
 
 ## 🤝 Let's build
 
