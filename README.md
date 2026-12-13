@@ -8,6 +8,7 @@
 
 **Java Backend Engineer** · Spring Boot · GenAI · DSA
 CS @ IIIT Nagpur (2029) · Nagpur, India
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-1A936F?style=for-the-badge&logo=vercel&logoColor=white)](https://divyansh-exe.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/divyansh-gupta-269334373)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Divyansh1411_)
