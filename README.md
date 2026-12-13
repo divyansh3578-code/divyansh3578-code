@@ -34,8 +34,8 @@ I'm a Java Backend Engineer with a strong DSA foundation and hands-on experience
 
 | **Project** | **What it does** | **Stack** | **Links** |
 | --- | --- | --- | --- |
-| **PramaanAI** | AI-powered bid compliance and verification platform. Automates tender checks with AI, OCR and rule-based validation, adds risk detection, and uses blockchain auditing for tamper-evident records. The final decision stays with the authorized officer. | AI · OCR · Blockchain · Vercel | [Repo](https://github.com/divyansh3578-code/YOUR-REPO) · [Live](https://YOUR-LIVE-URL) |
-| **CivicSeva** | AI-powered urban complaint management. Classifies, prioritizes and routes citizen-reported issues to the right authorities, with real-time complaint tracking. | Spring Boot · React · ML Services | [Repo](https://github.com/divyansh3578-code/YOUR-REPO) |
+| **PramaanAI** | AI-powered bid compliance and verification platform. Automates tender checks with AI, OCR and rule-based validation, adds risk detection, and uses blockchain auditing for tamper-evident records. The final decision stays with the authorized officer. | AI · OCR · Blockchain · Vercel | [Repo](https://github.com/divyansh3578-code/PramaanAI) |
+| **CivicSeva** | AI-powered urban complaint management. Classifies, prioritizes and routes citizen-reported issues to the right authorities, with real-time complaint tracking. | Spring Boot · React · ML Services | [Repo]((https://github.com/divyansh3578-code/CivicSeva)) |
 
 **How PramaanAI works:**
 
@@ -58,7 +58,7 @@ Tender document ──▶ OCR extraction
 
 | **Project** | **What it does** | **Stack** | **Links** |
 | --- | --- | --- | --- |
-| **CryptoScope** | Crypto analytics platform for tracking real-time market data and managing a personal portfolio. Integrates live market APIs into a responsive interface. | Web · Live Market Data APIs | [Repo](https://github.com/divyansh3578-code/YOUR-REPO) |
+| **CryptoScope** | Crypto analytics platform for tracking real-time market data and managing a personal portfolio. Integrates live market APIs into a responsive interface. | Web · Live Market Data APIs | [Live]( https://cryptoscope-ml71.onrender.com) [Repo](https://github.com/divyansh3578-code/YOUR-REPO](https://github.com/divyansh3578-code/CryptoScope)) |
 
 ## 🛠️ Tech stack
 
